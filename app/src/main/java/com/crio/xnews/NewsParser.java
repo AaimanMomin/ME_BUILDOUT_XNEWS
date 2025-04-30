@@ -14,7 +14,7 @@ public class NewsParser {
 // then return the list of NewsArticle objects contained in the response.
 
     public static List<NewsArticle> parse(String json) throws IOException {
-
-        return Collections.emptyList();
+        NewsApiResponse response = objectMapper.readValue(json, NewsApiResponse.class);
+        return response.getArticles();
     }
 }

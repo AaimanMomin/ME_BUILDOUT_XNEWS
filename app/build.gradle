@@ -26,7 +26,7 @@ dependencies {
 // TODO: CRIO_TASK_MODULE_PROJECT
 // Ensure to include the okhttp3 dependency with version 4.12.0. 
 // You can find the Gradle implementation statement on mvnrepository.com.
-
+	implementation("com.squareup.okhttp3:okhttp:4.12.0")
     // Use JUnit Jupiter for testing.
     testImplementation 'org.junit.jupiter:junit-jupiter:5.8.1'
 }
